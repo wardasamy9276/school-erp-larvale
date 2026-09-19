@@ -12,7 +12,11 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('schools', function (Blueprint $table) {
-            //
+            $table->softDeletes();
+
+            $table->unsignedInteger('sort_order')
+                ->default(0)
+                ->after('id');
         });
     }
 
@@ -22,7 +26,8 @@ return new class extends Migration
     public function down(): void
     {
         Schema::table('schools', function (Blueprint $table) {
-            //
+            $table->dropSoftDeletes();
+            $table->dropColumn('sort_order');
         });
     }
 };

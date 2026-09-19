@@ -10,11 +10,23 @@ class OnlineClassSeeder extends Seeder
 {
     public function run(): void
     {
-        OnlineClass::truncate();
-
         $classes = [
 
             [
+                'course_id' => 1,
+                'title_ar' => 'المحاضرة الأولى: مقدمة في البرمجة',
+                'title_en' => 'Lecture 1: Introduction to Programming',
+                'description_ar' => 'محاضرة تجريبية لاختبار نظام المحاضرات المباشرة.',
+                'description_en' => 'Test live lecture for the LMS.',
+                'teacher_name' => 'أ. أحمد محمود',
+                'meeting_url' => 'https://meet.google.com/test-lms-demo',
+                'start_time' => Carbon::now(),
+                'end_time' => Carbon::now()->addHour(),
+                'status' => 'live',
+            ],
+
+            [
+                'course_id' => 2,
                 'title_ar' => 'محاضرة الرياضيات - الصف الثالث الثانوي',
                 'title_en' => 'Mathematics - Grade 12',
                 'description_ar' => 'شرح التفاضل والتكامل وحل أسئلة الثانوية العامة.',
@@ -27,6 +39,7 @@ class OnlineClassSeeder extends Seeder
             ],
 
             [
+                'course_id' => 3,
                 'title_ar' => 'محاضرة الفيزياء - الصف الثاني الثانوي',
                 'title_en' => 'Physics - Grade 11',
                 'description_ar' => 'شرح قوانين الحركة والطاقة مع تدريبات عملية.',
@@ -39,6 +52,7 @@ class OnlineClassSeeder extends Seeder
             ],
 
             [
+                'course_id' => 4,
                 'title_ar' => 'محاضرة اللغة الإنجليزية - الصف الأول الثانوي',
                 'title_en' => 'English - Grade 10',
                 'description_ar' => 'شرح القواعد والمفردات وحل تدريبات اللغة الإنجليزية.',
@@ -51,6 +65,7 @@ class OnlineClassSeeder extends Seeder
             ],
 
             [
+                'course_id' => 5,
                 'title_ar' => 'محاضرة العلوم - الصف الثالث الإعدادي',
                 'title_en' => 'Science - Grade 9',
                 'description_ar' => 'شرح منهج العلوم للمرحلة الإعدادية ومراجعة الدروس.',
@@ -63,6 +78,7 @@ class OnlineClassSeeder extends Seeder
             ],
 
             [
+                'course_id' => 6,
                 'title_ar' => 'محاضرة اللغة العربية - الصف الثاني الإعدادي',
                 'title_en' => 'Arabic Language - Grade 8',
                 'description_ar' => 'شرح النحو والقراءة والتعبير.',
@@ -75,6 +91,7 @@ class OnlineClassSeeder extends Seeder
             ],
 
             [
+                'course_id' => 7,
                 'title_ar' => 'محاضرة الرياضيات - الصف السادس الابتدائي',
                 'title_en' => 'Mathematics - Grade 6',
                 'description_ar' => 'شرح الكسور والهندسة وحل التمارين.',
@@ -85,7 +102,6 @@ class OnlineClassSeeder extends Seeder
                 'end_time' => Carbon::now()->addHours(4),
                 'status' => 'upcoming',
             ],
-
         ];
 
         foreach ($classes as $class) {
@@ -93,3 +109,4 @@ class OnlineClassSeeder extends Seeder
         }
     }
 }
+

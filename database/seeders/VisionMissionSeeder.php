@@ -9,11 +9,9 @@ class VisionMissionSeeder extends Seeder
 {
     public function run(): void
     {
-
         $items = [
             [
-            
-                'image' =>'imge/op1.jpg',
+                'image' => 'imge/op1.jpg',
                 'title_ar' => 'الرؤية والريادة المؤسسية العالمية المتطورة',
                 'title_en' => 'Vision & Advanced Institutional Leadership',
                 'description_ar' => 'نسعى جاهدين لتحقيق الريادة المطلقة والتميز المستدام في تقديم خدمات تعليمية متطورة تدمج ببراعة بين الأصالة العريقة والمعاصرة الرقمية الحديثة، لنكون الخيار الأول لكل مؤسسة تعليمية تطمح نحو قمة المجد الأكاديمي والتقني المبتكر وفق أعلى المعايير العالمية المعتمدة.',
@@ -24,7 +22,7 @@ class VisionMissionSeeder extends Seeder
                 'btn_text_en' => 'Learn More',
             ],
             [
-            'image' => 'imge/op2.jpg',
+                'image' => 'imge/op2.jpg',
                 'title_ar' => 'الرسالة والأهداف السامية لتمكين الأجيال',
                 'title_en' => 'Mission & Core Goals for Student Empowerment',
                 'description_ar' => 'تمكين الطلاب بأحدث المهارات الأكاديمية والحياتية عبر كادر تعليمي استثنائي ومنظومة رقمية ذكية وشاملة تضمن بيئة تفاعلية محفزة على الابتكار والتفكير النقدي المستمر وبناء شخصية قيادية متكاملة قادرة على مواجهة تحديات المستقبل بثقة.',
@@ -90,10 +88,7 @@ class VisionMissionSeeder extends Seeder
                 'btn_text_en' => 'Financial Management',
             ],
             [
-               
-            
-
-                
+                'image' => 'imge/op8.jpg',
                 'title_ar' => 'الموارد البشرية وإدارة الكادر التعليمي',
                 'title_en' => 'Human Resources & Faculty Administration',
                 'description_ar' => 'إدارة شاملة للكادر التعليمي والإداري، متابعة الحضور بالبصمة وإدارة مسيرات الرواتب بمرونة واحترافية عالية تضمن بيئة عمل مستقرة ومحفزة ترفع من كفاءة الأداء الوظيفي العام.',
@@ -102,7 +97,6 @@ class VisionMissionSeeder extends Seeder
                 'details_en' => 'A complete HR management system covering personnel files, leave requests, performance evaluations, and automated payroll calculations. It empowers senior management with analytical dashboards designed to enhance staff performance and maintain a stable, motivating work environment.',
                 'btn_text_ar' => 'الموارد البشرية',
                 'btn_text_en' => 'Human Resources',
-                
             ],
             [
                 'image' => 'imge/op9.jpg',

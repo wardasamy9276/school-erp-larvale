@@ -1,80 +1,32 @@
 <?php
 
-namespace Database\Seeders;
+namespace App\Models;
 
-use Illuminate\Database\Seeder;
-use App\Models\OnlineClass;
-use Carbon\Carbon;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-class OnlineClassSeeder extends Seeder
+class OnlineClassAttendance extends Model
 {
-    public function run(): void
+    protected $fillable = [
+        'online_class_id',
+        'user_id',
+        'student_name',
+        'joined_at',
+        'left_at',
+        'attended',
+    ];
+
+    protected $casts = [
+        'joined_at' => 'datetime',
+        'left_at' => 'datetime',
+        'attended' => 'boolean',
+    ];
+
+    public function onlineClass(): BelongsTo
     {
-        OnlineClass::truncate();
-
-
-        OnlineClass::create([
-
-            "title_ar" => "محاضرة الرياضيات - الجبر",
-            "title_en" => "Mathematics Lecture - Algebra",
-
-            "description_ar" =>
-            "شرح درس الجبر وحل الأمثلة مع الطلاب مباشرة.",
-
-            "description_en" =>
-            "Live explanation of Algebra lessons with students.",
-
-
-            "teacher_name" => "أحمد محمد",
-
-
-            "meeting_url" =>
-            "https://meet.google.com/example",
-
-
-            "start_time" =>
-            Carbon::now()->addMinutes(5),
-
-
-            "end_time" =>
-            Carbon::now()->addHour(),
-
-
-            "status" => "upcoming"
-
-        ]);
-
-
-
-        OnlineClass::create([
-
-            "title_ar" => "محاضرة العلوم",
-            "title_en" => "Science Lecture",
-
-            "description_ar" =>
-            "شرح درس الطاقة والتجارب العلمية.",
-
-            "description_en" =>
-            "Energy lesson and experiments.",
-
-
-            "teacher_name" => "سارة علي",
-
-
-            "meeting_url" =>
-            "https://meet.google.com/example2",
-
-
-            "start_time" =>
-            Carbon::now()->subMinutes(20),
-
-
-            "end_time" =>
-            Carbon::now()->addMinutes(40),
-
-
-            "status" => "live"
-
-        ]);
+        return $this->belongsTo(
+            OnlineClass::class,
+            'online_class_id'
+        );
     }
 }
